@@ -1,0 +1,19 @@
+.dropdown button{
+    background-color: aliceblue;
+    color: black;
+    padding: 2px 4px;
+}
+.dropdown a{
+    display: block;
+    color: black;
+    text-decoration: none;
+    padding: 2px 4px ;
+}
+.dropdown.content{
+    position: absolute;
+    background-color: rgba(240, 255, 255, 0.581);
+    min-width: 100px;
+}
+.dropdown:hover .content{
+    background-color: aqua;
+}
